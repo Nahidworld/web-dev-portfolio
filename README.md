@@ -1,185 +1,91 @@
-# 💼 Personal Portfolio Website
+# Personal Portfolio
 
-A modern, fully responsive personal portfolio website built with **HTML5, CSS3, and JavaScript** to showcase my skills, projects, education, and professional experience as a **Java Backend Developer**.
+A polished, static personal portfolio for **Md. Fahim Bin Imam Nahid**, a Software Engineer and Computer Science and Engineering graduate. The site presents verified experience, projects, research, education, awards, skills, and contact information.
 
-## 🌐 Live Demo
+Live site: <https://nahidworld.github.io/web-dev-portfolio/>
 
-🔗 **Portfolio:** https://nahidworld.github.io/web-dev-portfolio/
+Full content and design specification: [`PROJECT.md`](./PROJECT.md)
 
----
-![Portfolio Preview](images/screenshots/home.png)
+## Technology stack
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-# 📖 Overview
+- React
+- TypeScript
+- Vite
+- Modern CSS with CSS variables
+- GitHub Actions + GitHub Pages for static deployment
 
-This portfolio serves as my personal website where recruiters, clients, and fellow developers can learn more about me, explore my projects, and get in touch.
+## Prerequisites
 
-The website is designed with a clean, modern interface and follows responsive design principles to ensure a great user experience across desktop, tablet, and mobile devices.
+- Node.js 20.19+ or 22.12+
+- npm
+- Git
 
----
+## Installation
 
-# ✨ Features
+```bash
+git clone https://github.com/Nahidworld/web-dev-portfolio.git
+cd web-dev-portfolio
+npm install
+```
 
-- 🎨 Modern and clean UI
-- 📱 Fully responsive design
-- ⚡ Fast loading and lightweight
-- 🖼️ Hero section with profile image
-- 👨‍💻 About Me section
-- 💻 Technical Skills section
-- 🚀 Featured Projects showcase
-- 💼 Experience & Education timeline
-- 📄 Download Resume button
-- 📬 Contact section
-- ✨ Smooth scrolling navigation
-- 🎯 Scroll reveal animations
-- 🌍 SEO-friendly structure
+## Development
 
----
+```bash
+npm run dev
+```
 
-# 🛠️ Built With
+Open the local URL printed by Vite (usually `http://localhost:5173/web-dev-portfolio/` because the project base path matches GitHub Pages).
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
-- Font Awesome
-- Google Fonts
+## Quality checks
 
----
+```bash
+npm run typecheck
+npm run lint
+npm test
+```
 
-# 📂 Project Structure
+`npm test` runs focused unit tests for pure helper logic.
+
+## Build
+
+```bash
+npm run build
+```
+
+The static output is written to `dist/`. To test the production build locally:
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+Deployment is handled by `.github/workflows/deploy.yml` on pushes to `main`:
+
+1. Install dependencies with `npm ci`.
+2. Run type checking, tests, and `npm run build`.
+3. Publish `dist/` to GitHub Pages with the required `.nojekyll` file.
+
+To use this workflow, the repository's GitHub Pages source must be set to **GitHub Actions**. The Vite base path is `/web-dev-portfolio/` for project-page hosting.
+
+Do not push to `main` without explicit authorization from the repository owner.
+
+## Project structure
 
 ```text
-portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-├── images/
-│   ├── nahid2.png
-│   ├── projects/
-│   │   ├── library-management.png
-│   │   ├── thesis.png
-│   │   └── ...
-│   └── icons/
-│
-├── resume/
-│   └── CV.pdf
-│
-└── README.md
+src/
+  components/    Reusable UI and section components
+  data/          Structured, verified site content
+  styles/        Global tokens and base styles
+  App.tsx        Page composition
+  main.tsx       React entry point
+public/          Static assets copied verbatim to the build output
+resume/          Source resume PDF
+.github/         GitHub Pages deployment workflow
 ```
 
----
+## Contact
 
-# 📸 Screenshots
-
-## Home Page
-
-images/screenshots/home.png
-
-
-## Projects Section
-
-> Add a screenshot here
-
-```
-images/screenshots/projects.png
-```
-
-## Mobile View
-
-> Add a screenshot here
-
-```
-images/screenshots/mobile.png
-```
-
----
-
-# 🚀 Featured Projects
-
-### 📚 Library Management System
-
-A backend application built with **Java Spring Boot** featuring:
-
-- Authentication
-- Book Management
-- Borrow & Booking System
-- Reviews
-- PostgreSQL Database
-- REST APIs
-
----
-
-### 🩺 GI Disease Classification
-
-An undergraduate research project focused on gastrointestinal disease classification using:
-
-- Ensemble CNN
-- CBAM
-- SWA
-- Test-Time Augmentation
-- Kvasir-V2 Dataset
-
----
-
-# 📱 Responsive Design
-
-The website is optimized for:
-
-- 💻 Desktop
-- 💼 Laptop
-- 📱 Mobile
-- 📟 Tablet
-
----
-
-# 🚀 Getting Started
-
-Clone the repository
-
-```bash
-git clone https://github.com/Nahidworld/web-dev-portfolio
-```
-
-Navigate to the project
-
-```bash
-cd portfolio
-```
-
-Open `index.html` in your browser.
-
-No additional dependencies or installation are required.
-
----
-
-# 📬 Contact
-
-**Md. Fahim Bin Imam Nahid**
-
-📧 Email: mfbinahid@gmail.com
-
-💼 LinkedIn: https://linkedin.com/in/fahimbinimam
-
-💻 GitHub: https://github.com/nahidworld
-
-🌐 Portfolio: https://nahidworld.github.io/web-dev-portfolio/
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
-Feel free to fork this repository and customize it for your own personal portfolio.
-
----
-
-## ⭐ Support
-
-If you found this project helpful, please consider giving it a ⭐ on GitHub. It helps others discover the project and supports my work.
+- Email: <fahimbinimam@gmail.com>
+- GitHub: <https://github.com/Nahidworld>
+- LinkedIn: <https://linkedin.com/in/fahimbinimam>
