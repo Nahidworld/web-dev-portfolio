@@ -72,7 +72,7 @@ The design combines restraint and precision: generous whitespace, strong typogra
 | Accent | `#D6AD78` |
 | Border | `#303030` |
 
-Color tokens are implemented as CSS variables and consumed throughout the app. Accent color is used sparingly for emphasis and interaction state.
+Color tokens are implemented as CSS variables and consumed throughout the app. Accent color is used sparingly for emphasis and interaction state. A darker `--color-accent-text` derivative (`#8A6232` in light theme) is used for small accent text so it meets WCAG AA contrast while preserving the specified accent for rules, borders and decorative details.
 
 ## Typography
 

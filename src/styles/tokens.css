@@ -6,6 +6,7 @@
   --color-text: #171717;
   --color-muted: #737373;
   --color-accent: #b68c5a;
+  --color-accent-text: #8a6232;
   --color-border: #e7e5e0;
 
   --color-text-rgb: 23 23 23;
@@ -43,6 +44,7 @@
   --color-text: #f5f5f2;
   --color-muted: #a3a3a3;
   --color-accent: #d6ad78;
+  --color-accent-text: #d6ad78;
   --color-border: #303030;
 
   --color-text-rgb: 245 245 242;

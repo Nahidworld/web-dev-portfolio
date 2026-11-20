@@ -30,7 +30,7 @@
 }
 
 .section-heading__meta span:first-child {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .section-heading__meta span:last-child {

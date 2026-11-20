@@ -26,7 +26,7 @@
 }
 
 .hero__title em {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-style: italic;
 }
 
@@ -102,8 +102,9 @@
 
 .hero__portrait figcaption {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
   margin-top: 1rem;
   color: var(--color-muted);
   font-family: var(--font-mono);
@@ -134,7 +135,7 @@
 }
 
 .hero__scroll:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 /* About */
@@ -201,7 +202,7 @@
 }
 
 .skill-row__label {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   font-weight: 500;
@@ -218,7 +219,7 @@
 
 .skill-row__items li:not(:last-child)::after {
   margin-left: 1.5rem;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   content: '·';
 }
 
@@ -232,7 +233,7 @@
 }
 
 .experience__period {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.06em;
@@ -307,7 +308,7 @@
 }
 
 .experience__highlights strong {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-serif);
   font-size: 2.5rem;
   font-weight: 400;
@@ -334,7 +335,7 @@
 
 .project__index {
   padding-top: 0.4rem;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
 }
@@ -384,7 +385,7 @@
 .project__highlights li::before {
   position: absolute;
   left: 0;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   content: '—';
 }
 
@@ -438,7 +439,7 @@
 }
 
 .project__cover-label {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .project__cover-title {
@@ -474,7 +475,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.08em;
@@ -533,7 +534,7 @@
 }
 
 .education__years {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.08em;
@@ -601,7 +602,7 @@
 
 .award__index {
   padding-top: 0.4rem;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
 }
@@ -637,19 +638,21 @@
 
 .contact__email {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
   gap: 0.6rem;
   margin-top: 2rem;
   font-family: var(--font-serif);
   font-size: clamp(1.5rem, 3.5vw, 2.75rem);
   line-height: 1.1;
-  text-decoration-color: var(--color-accent);
+  overflow-wrap: anywhere;
+  text-decoration-color: var(--color-accent-text);
 }
 
 .contact__email .icon {
   width: 0.6em;
   height: 0.6em;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .contact__label {
@@ -761,5 +764,9 @@
 
   .project__cover {
     min-height: 180px;
+  }
+
+  .contact__email {
+    font-size: clamp(1.25rem, 6vw, 1.75rem);
   }
 }

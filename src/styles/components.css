@@ -41,9 +41,9 @@
 }
 
 .button:hover {
-  border-color: var(--color-accent);
+  border-color: var(--color-accent-text);
   background: transparent;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   transform: translateY(-2px);
 }
 
@@ -70,8 +70,8 @@
 }
 
 .text-link:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 
 .site-header {
@@ -98,7 +98,7 @@
 }
 
 .brand span {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .site-nav {
@@ -126,11 +126,11 @@
 }
 
 .site-nav__list a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .site-nav__number {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   font-size: 0.625rem;
 }
 
@@ -159,8 +159,8 @@
 }
 
 .theme-toggle:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 
 .theme-toggle__icon {
@@ -218,7 +218,7 @@
 }
 
 .social-links a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .social-links--detailed {
@@ -271,7 +271,7 @@
 }
 
 .site-footer a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 .site-footer__links {

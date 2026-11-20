@@ -25,3 +25,4 @@ Significant changes to this project are documented here. Format follows Keep a C
 
 - Replaced the previous HTML/CSS/JavaScript implementation with a React + TypeScript + Vite application.
 - Removed obsolete source files and unused legacy assets from the working tree; the previous implementation remains available in Git history.
+- Added an accessible darkened accent variant for small light-theme text while retaining the specified accent color for decorative use.
