@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+
+  --color-bg: #f8f7f4;
+  --color-surface: #ffffff;
+  --color-text: #171717;
+  --color-muted: #737373;
+  --color-accent: #b68c5a;
+  --color-border: #e7e5e0;
+
+  --color-text-rgb: 23 23 23;
+  --color-muted-rgb: 115 115 115;
+  --color-accent-rgb: 182 140 90;
+
+  --font-serif: 'Instrument Serif', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 1.3vw, 1.1875rem);
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: clamp(3rem, 6vw, 5rem);
+  --space-xl: clamp(5rem, 10vw, 9rem);
+
+  --container-width: 1200px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --header-height: 4.75rem;
+
+  --radius: 2px;
+  --transition: 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #111111;
+  --color-surface: #1a1a1a;
+  --color-text: #f5f5f2;
+  --color-muted: #a3a3a3;
+  --color-accent: #d6ad78;
+  --color-border: #303030;
+
+  --color-text-rgb: 245 245 242;
+  --color-muted-rgb: 163 163 163;
+  --color-accent-rgb: 214 173 120;
+}
