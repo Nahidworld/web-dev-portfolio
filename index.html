@@ -1,277 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md. Fahim Bin Imam Nahid | Java Backend Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Md. Fahim Bin Imam Nahid — Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Md. Fahim Bin Imam Nahid, a Software Engineer and Computer Science and Engineering graduate working across backend systems, full-stack applications, and machine learning."
+    />
+    <meta name="author" content="Md. Fahim Bin Imam Nahid" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nahidworld.github.io/web-dev-portfolio/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Md. Fahim Bin Imam Nahid — Software Engineer" />
+    <meta property="og:title" content="Md. Fahim Bin Imam Nahid — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Backend development, full-stack applications, and machine learning — explore the work and experience of Md. Fahim Bin Imam Nahid."
+    />
+    <meta property="og:url" content="https://nahidworld.github.io/web-dev-portfolio/" />
+    <meta
+      property="og:image"
+      content="https://nahidworld.github.io/web-dev-portfolio/og-image.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Editorial portfolio card for Md. Fahim Bin Imam Nahid, Software Engineer"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Md. Fahim Bin Imam Nahid — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Backend development, full-stack applications, and machine learning — explore the work and experience of Md. Fahim Bin Imam Nahid."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nahidworld.github.io/web-dev-portfolio/og-image.png"
+    />
+
+    <meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- Apply the saved/system theme before stylesheets load to avoid a flash. -->
     <script>
-        (function () {
-            try {
-                var stored = localStorage.getItem("portfolio-theme");
-                var theme = stored === "light" || stored === "dark"
-                    ? stored
-                    : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-                document.documentElement.dataset.theme = theme;
-                document.documentElement.style.colorScheme = theme;
-            } catch (error) {
-                /* CSS media query fallback handles system preference without JS. */
-            }
-        })();
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
     </script>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="styles/tokens.css">
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/styles.css">
-    <link rel="stylesheet" href="styles/navigation.css">
-    <link rel="stylesheet" href="styles/hero.css">
-    <script src="scripts/theme.js" defer></script>
-    <script src="scripts/navigation.js" defer></script>
-</head>
-
-<body>
+  </head>
+  <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="site-header">
-        <nav class="nav container" aria-label="Primary">
-            <a class="brand" href="#home" aria-label="Nahid — back to top">NAHID<span>.</span></a>
-
-            <ul class="nav-links" id="primary-navigation">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <div class="nav-actions">
-                <button class="theme-toggle" type="button" data-theme-toggle
-                    aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
-                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                        stroke-linecap="round" aria-hidden="true">
-                        <circle cx="12" cy="12" r="4"></circle>
-                        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
-                    </svg>
-                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path>
-                    </svg>
-                </button>
-                <a class="btn btn--compact" href="resume/Resume-of-Md-Fahim-Bin-Imam-Nahid.pdf" download>Resume</a>
-            </div>
-
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
-                aria-label="Open navigation menu">
-                <span class="menu-toggle__bar"></span>
-                <span class="menu-toggle__bar"></span>
-                <span class="menu-toggle__bar"></span>
-            </button>
-        </nav>
-    </header>
-
-    <main id="main-content">
-        <section class="hero container" id="home">
-            <div class="hero__content">
-                <p class="hero__eyebrow">Software Engineer</p>
-                <h1 class="hero__title">
-                    <span class="hero__line">Building thoughtful</span>
-                    <span class="hero__line">digital experiences<span class="hero__period">.</span></span>
-                </h1>
-                <p class="hero__intro">Hi, I'm Nahid — a Software Engineer interested in frontend development,
-                    modern web technologies, and building meaningful digital products.</p>
-                <ul class="hero__meta">
-                    <li><span>Based in</span> Bangladesh</li>
-                    <li><span>Education</span> Computer Science &amp; Engineering graduate</li>
-                    <li><span>Experience</span> Former Software Engineer Trainee at Brain Station 23</li>
-                </ul>
-                <div class="hero__actions">
-                    <a class="btn" href="#projects">Explore My Work</a>
-                    <a class="btn-outline" href="resume/Resume-of-Md-Fahim-Bin-Imam-Nahid.pdf" download>Download Resume</a>
-                </div>
-                <ul class="hero__socials" aria-label="Social links">
-                    <li><a href="https://github.com/Nahidworld" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
-                    <li><a href="https://linkedin.com/in/fahimbinimam" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
-                    <li><a href="mailto:fahimbinimam@gmail.com">
-                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></li>
-                </ul>
-            </div>
-            <figure class="hero__portrait">
-                <img src="images/nahid2.png" alt="Portrait of Nahid" width="450" height="570">
-                <figcaption>Md. Fahim Bin Imam Nahid<span>Software Engineer</span></figcaption>
-            </figure>
-        </section>
-
-        <section id="about" class="container">
-            <h2>About Me</h2>
-            <p>I completed my B.Sc. in Computer Science & Engineering from AIUB. During my internship at Brain Station
-                23 PLC, I worked with Java Spring Boot, fintech microservices, production support, Grafana monitoring
-                and Root Cause Analysis (RCA). I enjoy solving backend problems and continuously improving my software
-                engineering skills.</p>
-
-            <div class="info-grid">
-                <div><strong>Name</strong><span>Md. Fahim Bin Imam Nahid</span></div>
-                <div><strong>Email</strong><span>mfbinahid@gmail.com</span></div>
-                <div><strong>Location</strong><span>Dhaka, Bangladesh</span></div>
-                <div><strong>Degree</strong><span>B.Sc. in CSE (AIUB)</span></div>
-            </div>
-        </section>
-
-        <section id="skills" class="container">
-            <h2>Technical Skills</h2>
-            <div class="card-grid">
-                <div class="card"><i class="fa-brands fa-java"></i>
-                    <h3>Java</h3>
-                    <p>Core Java, OOP, Collections, JDBC, Exception Handling.</p>
-                </div>
-                <div class="card"><i class="fa-solid fa-leaf"></i>
-                    <h3>Spring Boot</h3>
-                    <p>REST APIs, Spring Data JPA, Validation, Layered Architecture.</p>
-                </div>
-                <div class="card"><i class="fa-solid fa-database"></i>
-                    <h3>PostgreSQL</h3>
-                    <p>SQL, schema design and database integration.</p>
-                </div>
-                <div class="card"><i class="fa-brands fa-git-alt"></i>
-                    <h3>Git & Microservices</h3>
-                    <p>Version control, Agile workflow and fintech microservices.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-container">
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <img src="images/projects/library-management.png" alt="Library Management System">
-                    <div class="project-content">
-                        <h3>Library Management System</h3>
-                        <p>
-                            A complete backend system built using Java Spring Boot,
-                            PostgreSQL, Spring Security and REST APIs. Includes
-                            authentication, book management, borrowing, booking,
-                            reviews and admin dashboard.
-                        </p>
-                        <div class="project-tech">
-                            <span>Java</span>
-                            <span>Spring Boot</span>
-                            <span>PostgreSQL</span>
-                            <span>REST API</span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="https://github.com/Nahidworld/lms-backend-23" class="btn-primary">
-                                <i class="fa-brands fa-github"></i>
-                                GitHub
-                            </a>
-                            <a href="https://github.com/Nahidworld/lms-backend-23" class="btn-contact">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-
-                <div class="project-card" id="research">
-                    <img src="images/projects/thesis.png" alt="GI Disease Classification">
-                    <div class="project-content">
-                        <h3>GI Disease Classification</h3>
-                        <p>
-                            Undergraduate thesis using Ensemble CNN,
-                            CBAM, SWA and Test-Time Augmentation for
-                            gastrointestinal disease classification on
-                            the Kvasir-V2 dataset.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>TensorFlow</span>
-                            <span>CNN</span>
-                            <span>Research</span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="#" class="btn-primary">
-                                <i class="fa-brands fa-github"></i> GitHub</a>
-                            <a href="#" class="btn-contact">
-                                Paper
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="container">
-            <h2>Experience & Education</h2>
-            <div class="timeline-item">
-                <h3>Software Engineer Trainee</h3>
-                <p><strong>Brain Station 23 PLC</strong> | 2025</p>
-                <ul>
-                    <li>Backend development using Java Spring Boot.</li>
-                    <li>Worked on fintech microservices.</li>
-                    <li>Investigated production issues.</li>
-                    <li>Prepared RCA reports and monitored Grafana dashboards.</li>
-                </ul>
-            </div>
-            <div class="timeline-item">
-                <h3>B.Sc. in Computer Science & Engineering</h3>
-                <p><strong>American International University-Bangladesh (AIUB)</strong></p>
-            </div>
-        </section>
-
-    </main>
-
-    <footer id="contact">
-        <div class="container">
-
-            <h2>Let's Connect</h2>
-
-            <p>
-                I'm currently looking for Software Engineer opportunities.
-                Feel free to connect with me.
-            </p>
-
-            <p>
-                Email:
-                <a href="mailto:mfbinahid@gmail.com">
-                    mfbinahid@gmail.com
-                </a>
-            </p>
-
-            <div class="socials">
-                <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-                    LinkedIn
-                </a>
-
-                <a href="https://github.com/your-github" target="_blank">
-                    GitHub
-                </a>
-
-                <a href="https://facebook.com/your-facebook" target="_blank">
-                    Facebook
-                </a>
-            </div>
-
-            <hr>
-
-            <p class="copyright">
-                © <span class="year"></span> Md. Fahim Bin Imam Nahid.
-                All Rights Reserved.
-            </p>
-
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 2rem; font-family: sans-serif">
+        This portfolio uses JavaScript for theme and navigation controls. Please enable JavaScript
+        to view the full experience, or contact fahimbinimam@gmail.com.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
