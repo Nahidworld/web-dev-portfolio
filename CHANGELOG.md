@@ -11,10 +11,17 @@ Significant changes to this project are documented here. Format follows Keep a C
 - `AGENTS.md` with persistent coding and content-integrity instructions.
 - `README.md` with setup, development, build, and deployment commands.
 - `CHANGELOG.md` for significant project changes.
+- Fresh Vite configuration with the `/web-dev-portfolio/` base path and a GitHub Actions Pages deployment workflow.
+- Design tokens for the specified light and dark palettes, editorial typography, spacing, and responsive breakpoints.
+- Pre-paint theme initialization, persisted preference, system theme detection, and accessible theme toggle.
+- Structured content modules for profile data, skills, experience, projects, research, awards, and education.
+- All portfolio sections: navigation, hero, about, skills, experience, projects, research, education, awards, contact, and footer.
+- Responsive mobile navigation, skip link, semantic landmarks, visible focus states, and reduced-motion support.
+- SEO and Open Graph metadata, custom SVG favicon, generated social preview image, `.nojekyll`, and custom `404.html`.
+- Verified resume asset served from `public/resume/`, plus optimized local portrait image.
+- TypeScript typechecking, focused content/theme tests, and a production build script.
 
-### Planned
+### Changed
 
-- Initialize the React + TypeScript + Vite application.
-- Implement design tokens, theming, and responsive layout.
-- Build portfolio sections from structured content data.
-- Add GitHub Pages deployment, SEO metadata, and production quality checks.
+- Replaced the previous HTML/CSS/JavaScript implementation with a React + TypeScript + Vite application.
+- Removed obsolete source files and unused legacy assets from the working tree; the previous implementation remains available in Git history.

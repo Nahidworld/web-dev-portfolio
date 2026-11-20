@@ -40,7 +40,6 @@ Open the local URL printed by Vite (usually `http://localhost:5173/web-dev-portf
 
 ```bash
 npm run typecheck
-npm run lint
 npm test
 ```
 
