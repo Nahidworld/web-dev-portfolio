@@ -22,7 +22,8 @@ export function Hero() {
           <p className="hero__lead">
             Hi, I&apos;m {profile.shortName} — a Computer Science and Engineering graduate with
             experience across backend services, full-stack applications and machine learning. I&apos;m
-            growing toward frontend engineering and modern web architecture.
+            especially interested in backend and full-stack engineering, system design and project
+            management.
           </p>
 
           <dl className="hero__facts">
@@ -32,7 +33,7 @@ export function Hero() {
             </div>
             <div>
               <dt>Interested in</dt>
-              <dd>Frontend engineering</dd>
+              <dd>Backend, full-stack &amp; system design</dd>
             </div>
             <div>
               <dt>Background</dt>

@@ -17,7 +17,7 @@ export function Contact() {
           <div>
             <p className="contact__intro">
               I&apos;m interested in software engineering roles and collaborations involving
-              backend systems, full-stack products and frontend engineering.
+              backend systems, full-stack products, system design and project management.
             </p>
             <a className="contact__email" href={`mailto:${profile.email}`}>
               {profile.email}

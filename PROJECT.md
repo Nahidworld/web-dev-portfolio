@@ -13,13 +13,13 @@ Production site: <https://nahidworld.github.io/web-dev-portfolio/>
 
 - **Name:** Md. Fahim Bin Imam Nahid
 - **Professional title:** Software Engineer
-- **Positioning:** A Computer Science and Engineering graduate with experience in backend development, enterprise software, full-stack applications, and machine learning. Particularly interested in frontend engineering, modern web technologies, software architecture, and building meaningful digital products.
-- **Honesty constraint:** Do not exaggerate experience. Do not describe Nahid as an experienced React specialist. Represent frontend work as an interest and learning direction, supported by Next.js/Tailwind CSS skills from the resume.
+- **Positioning:** A Computer Science and Engineering graduate with experience in backend development, enterprise software, full-stack applications, and machine learning. Particularly interested in backend and full-stack engineering, system design, and project management.
+- **Honesty constraint:** Do not exaggerate experience. Do not describe Nahid as an experienced React or frontend specialist. Frontend work (Next.js, Tailwind CSS) remains a supporting skill from the resume. System design and project management are stated as interests only; do not imply certification, formal training, or professional project-management experience.
 
 ## Target audience
 
 - Recruiters and engineering hiring teams
-- Technical leads looking for backend/full-stack and frontend-adjacent candidates
+- Technical leads looking for backend, full-stack and system-oriented candidates
 - Fellow developers and collaborators
 - Academic or research contacts interested in machine learning work
 

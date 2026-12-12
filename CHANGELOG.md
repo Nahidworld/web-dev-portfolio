@@ -31,3 +31,4 @@ Significant changes to this project are documented here. Format follows Keep a C
 - Restructured the Projects section into five featured rows plus a compact list of additional projects.
 - Derived project numbering from display order instead of hardcoded data values.
 - Updated content tests to validate project structure and links rather than a fixed project count.
+- Reframed the profile's interests around backend and full-stack engineering, system design and project management instead of frontend engineering.
