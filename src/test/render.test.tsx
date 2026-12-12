@@ -27,6 +27,8 @@ describe('portfolio page', () => {
     expect(html).toContain('97.00% accuracy');
     expect(html).toContain('Under Review');
     expect(html).toContain('3.82 / 4.00');
+    expect(html).toContain('Cockroach Poker');
+    expect(html).toContain('More projects');
   });
 
   it('does not render placeholder links', () => {

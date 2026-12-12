@@ -3,27 +3,59 @@ export type ProjectLink = {
   href: string;
 };
 
-export type Project = {
+type ProjectCover = {
+  label: string;
+  title: string;
+  metric?: string;
+};
+
+type ProjectBase = {
   id: string;
-  index: string;
   category: string;
   title: string;
   summary: string;
   highlights: readonly string[];
   technologies: readonly string[];
   links: readonly ProjectLink[];
-  cover: {
-    label: string;
-    title: string;
-    metric?: string;
-  };
-  featured?: boolean;
+  year?: string;
 };
+
+export type FeaturedProject = ProjectBase & {
+  featured: true;
+  cover: ProjectCover;
+};
+
+export type AdditionalProject = ProjectBase & {
+  featured?: false;
+  cover?: never;
+};
+
+export type Project = FeaturedProject | AdditionalProject;
 
 export const projects: readonly Project[] = [
   {
+    id: 'cockroach-poker',
+    category: 'Full-stack Application',
+    title: 'Cockroach Poker',
+    summary:
+      'A real-time multiplayer web version of the Cockroach Poker bluffing card game, with a Spring Boot game server and a React client connected over WebSocket.',
+    highlights: [
+      'Multiplayer rooms for 2–6 players with 64 cards across 8 creature types.',
+      'Server-authoritative game rules over STOMP WebSocket, with REST for room management.',
+      'Reconnect grace period, room limits and in-memory room lifecycle.',
+    ],
+    technologies: ['Java 21', 'Spring Boot 4', 'WebSocket/STOMP', 'React 18', 'Vite'],
+    links: [{ label: 'GitHub repository', href: 'https://github.com/Nahidworld/CockroachPoker' }],
+    cover: {
+      label: 'Full-stack · Real-time',
+      title: 'Multiplayer bluffing game',
+      metric: '2–6 players',
+    },
+    featured: true,
+    year: '2026',
+  },
+  {
     id: 'gi-disease-classification',
-    index: '01',
     category: 'Research / Machine Learning',
     title: 'Enhanced Gastrointestinal Disease Classification using Deep Learning',
     summary:
@@ -49,7 +81,6 @@ export const projects: readonly Project[] = [
   },
   {
     id: 'catering-service-management',
-    index: '02',
     category: 'Full-stack Application',
     title: 'Catering Service Management System',
     summary:
@@ -65,10 +96,10 @@ export const projects: readonly Project[] = [
       label: 'Full-stack · Web',
       title: 'Menus, roles and secure access',
     },
+    featured: true,
   },
   {
     id: 'library-management-system',
-    index: '03',
     category: 'Backend Engineering',
     title: 'Library Management System',
     summary:
@@ -86,10 +117,33 @@ export const projects: readonly Project[] = [
       label: 'Backend · Spring Boot',
       title: 'Library operations, end to end',
     },
+    featured: true,
+  },
+  {
+    id: 'task-management-api-dotnet',
+    category: 'Backend Engineering',
+    title: 'Task Management API',
+    summary:
+      'A layered REST API for managing users, projects and tasks, built with ASP.NET Web API 2, Entity Framework and Unity dependency injection.',
+    highlights: [
+      'Three-layer architecture across the Web API, business logic and data access.',
+      'CRUD endpoints for users, projects and tasks with DTO contracts.',
+      'Entity Framework Code First migrations and a sample SQL Server database.',
+    ],
+    technologies: ['C#', 'ASP.NET Web API 2', 'Entity Framework 6', 'Unity', 'SQL Server'],
+    links: [
+      { label: 'GitHub repository', href: 'https://github.com/Nahidworld/Task-Management' },
+    ],
+    cover: {
+      label: 'Backend · ASP.NET',
+      title: 'Users, projects and tasks',
+      metric: '3-layer architecture',
+    },
+    featured: true,
+    year: '2026',
   },
   {
     id: 'bitcoin-price-prediction',
-    index: '04',
     category: 'Machine Learning',
     title: 'Bitcoin Price Prediction using Machine Learning',
     summary:
@@ -101,9 +155,41 @@ export const projects: readonly Project[] = [
     ],
     technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib'],
     links: [{ label: 'GitHub repository', href: 'https://github.com/Nahidworld/Machine-Learning' }],
-    cover: {
-      label: 'Machine Learning · Python',
-      title: 'Forecasting from historical data',
-    },
+  },
+  {
+    id: 'task-management-system',
+    category: 'Backend Engineering',
+    title: 'Task Management System',
+    summary:
+      'A Spring Boot task tracking API with task lists, priorities, due dates and statuses, built with a layered controller, service and repository design.',
+    highlights: [
+      'CRUD task lists and tasks with priorities, due dates and statuses.',
+      'Spring Data JPA persistence backed by PostgreSQL.',
+      'Validation, global error handling and Swagger UI documentation.',
+    ],
+    technologies: ['Java 17', 'Spring Boot', 'Spring Data JPA', 'Hibernate', 'PostgreSQL', 'OpenAPI'],
+    links: [
+      { label: 'GitHub repository', href: 'https://github.com/Nahidworld/Task_Management' },
+    ],
+    year: '2025',
+  },
+  {
+    id: 'mini-compiler-design',
+    category: 'Systems Programming',
+    title: 'Mini Compiler Design',
+    summary:
+      'A C++ lexical analyzer that reads source files and classifies tokens including keywords, headers, identifiers, operators and constants.',
+    highlights: [
+      'Classifies keywords, preprocessor headers, identifiers, operators, punctuation and constants.',
+      'Reads tokens from source files and reports invalid identifiers.',
+    ],
+    technologies: ['C++'],
+    links: [
+      {
+        label: 'GitHub repository',
+        href: 'https://github.com/Nahidworld/Mini-Compiler-Design',
+      },
+    ],
+    year: '2025',
   },
 ];
