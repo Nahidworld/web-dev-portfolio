@@ -24,8 +24,8 @@ export function About() {
             <p>
               My professional work has centered on Java Spring Boot services, REST APIs and
               production support for banking clients. Alongside that, I have built full-stack
-              applications and machine learning projects. {profile.interests} I care about reliable
-              systems and clear, maintainable software.
+              applications and machine learning projects. I&apos;m particularly interested in{' '}
+              {profile.interests}. I care about reliable systems and clear, maintainable software.
             </p>
 
             <dl className="about__facts">

@@ -15,7 +15,7 @@ export const profile = {
   locationDetail: 'Dhaka, Bangladesh',
   positioning:
     'Computer Science and Engineering graduate with experience in backend development, enterprise software, full-stack applications and machine learning.',
-  interests: 'Backend and full-stack engineering, system design and project management.',
+  interests: 'backend and full-stack engineering, system design and project management',
 } as const;
 
 export const navigation = [
