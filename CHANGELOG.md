@@ -22,6 +22,7 @@ Significant changes to this project are documented here. Format follows Keep a C
 - TypeScript typechecking, focused content/theme tests, and a production build script.
 - Cockroach Poker, Task Management API (.NET), Task Management System and Mini Compiler Design project entries.
 - A compact "More projects" list for additional work beneath the featured project rows.
+- Real project screenshots for Cockroach Poker and Mini Compiler Design, captured from the running application and the project repository.
 
 ### Changed
 

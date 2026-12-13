@@ -1,6 +1,16 @@
+import cockroachTable from '../assets/projects/cockroach-poker-table.webp';
+import miniCompiler from '../assets/projects/mini-compiler-1.webp';
+
 export type ProjectLink = {
   label: string;
   href: string;
+};
+
+export type ProjectImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
 };
 
 type ProjectCover = {
@@ -17,6 +27,7 @@ type ProjectBase = {
   highlights: readonly string[];
   technologies: readonly string[];
   links: readonly ProjectLink[];
+  image?: ProjectImage;
   year?: string;
 };
 
@@ -46,6 +57,12 @@ export const projects: readonly Project[] = [
     ],
     technologies: ['Java 21', 'Spring Boot 4', 'WebSocket/STOMP', 'React 18', 'Vite'],
     links: [{ label: 'GitHub repository', href: 'https://github.com/Nahidworld/CockroachPoker' }],
+    image: {
+      src: cockroachTable,
+      alt: 'Cockroach Poker game table showing two players, the room code and a hand of cards.',
+      width: 1200,
+      height: 750,
+    },
     cover: {
       label: 'Full-stack · Real-time',
       title: 'Multiplayer bluffing game',
@@ -190,6 +207,12 @@ export const projects: readonly Project[] = [
         href: 'https://github.com/Nahidworld/Mini-Compiler-Design',
       },
     ],
+    image: {
+      src: miniCompiler,
+      alt: 'Mini Compiler lexical analyzer output showing classified tokens in a terminal window.',
+      width: 1200,
+      height: 674,
+    },
     year: '2025',
   },
 ];

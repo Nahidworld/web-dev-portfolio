@@ -75,18 +75,34 @@ export function Projects() {
                   <ProjectLinks links={project.links} />
                 </div>
 
-                <div className="project__cover project__cover--featured">
-                  <span className="project__cover-index" aria-hidden="true">
-                    {number}
-                  </span>
-                  <div>
-                    <p className="project__cover-label">{project.cover.label}</p>
-                    <p className="project__cover-title">{project.cover.title}</p>
+                {project.image ? (
+                  <figure className="project__cover project__cover--media">
+                    <img
+                      src={project.image.src}
+                      alt={project.image.alt}
+                      width={project.image.width}
+                      height={project.image.height}
+                      loading="lazy"
+                    />
+                    <figcaption className="project__cover-caption">
+                      <span className="project__cover-label">{project.cover.label}</span>
+                      <span className="project__cover-title">{project.cover.title}</span>
+                    </figcaption>
+                  </figure>
+                ) : (
+                  <div className="project__cover project__cover--featured">
+                    <span className="project__cover-index" aria-hidden="true">
+                      {number}
+                    </span>
+                    <div>
+                      <p className="project__cover-label">{project.cover.label}</p>
+                      <p className="project__cover-title">{project.cover.title}</p>
+                    </div>
+                    {project.cover.metric ? (
+                      <p className="project__cover-metric">{project.cover.metric}</p>
+                    ) : null}
                   </div>
-                  {project.cover.metric ? (
-                    <p className="project__cover-metric">{project.cover.metric}</p>
-                  ) : null}
-                </div>
+                )}
               </article>
             );
           })}
@@ -106,7 +122,10 @@ export function Projects() {
                 const number = String(featuredProjects.length + index + 1).padStart(2, '0');
 
                 return (
-                  <li className="project-more__item" key={project.id}>
+                  <li
+                    className={`project-more__item${project.image ? ' project-more__item--with-image' : ''}`}
+                    key={project.id}
+                  >
                     <p className="project-more__index" aria-hidden="true">
                       {number}
                     </p>
@@ -122,6 +141,18 @@ export function Projects() {
                       <ProjectTechnologies technologies={project.technologies} />
                       <ProjectLinks links={project.links} />
                     </div>
+
+                    {project.image ? (
+                      <figure className="project-more__image">
+                        <img
+                          src={project.image.src}
+                          alt={project.image.alt}
+                          width={project.image.width}
+                          height={project.image.height}
+                          loading="lazy"
+                        />
+                      </figure>
+                    ) : null}
                   </li>
                 );
               })}

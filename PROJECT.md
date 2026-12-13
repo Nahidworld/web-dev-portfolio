@@ -89,7 +89,7 @@ Large headings should feel editorial and deliberate, not merely oversized. Use t
 3. About — concise professional summary and verified personal facts
 4. Skills and Technologies — grouped skills without invented proficiency levels
 5. Professional Experience — Brain Station 23 role and contributions
-6. Projects — five featured projects plus a compact list of additional projects, each with technologies, highlights, and real source links
+6. Projects — five featured projects plus a compact list of additional projects, each with technologies, highlights, real source links, and real screenshots where available
 7. Research and Publication — GI research project and publication status
 8. Education — B.Sc. at AIUB
 9. Awards — Dean's Award and DU AI Challenge ranking
@@ -197,7 +197,7 @@ The portfolio presents five featured projects in editorial rows and a compact "M
 - **Repository:** <https://github.com/Nahidworld/Mini-Compiler-Design>
 - **Year:** 2025
 
-Do not invent live demo URLs, metrics, images, or case-study descriptions for these projects. Live demo links can be added later only after the owner provides verified URLs.
+Do not invent live demo URLs, metrics, images, or case-study descriptions for these projects. Project images must be real screenshots captured from the owner's repositories or the running application; never use invented or AI-generated mockups. Live demo links can be added later only after the owner provides verified URLs.
 
 ## Education
 
